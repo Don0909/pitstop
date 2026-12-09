@@ -1,0 +1,1614 @@
+{
+ "https://api.github.com/repos/Don0909/reservas-excursiones-islandia/actions/runs/48367710412/attempts/1/jobs?per_page=100": {
+  "body": {
+   "jobs": [
+    {
+     "completed_at": "2026-12-09T17:56:56Z",
+     "conclusion": "success",
+     "id": 148531093602,
+     "name": "Analyze (actions)",
+     "run_attempt": 1,
+     "run_id": 48367710412,
+     "started_at": "2026-12-09T17:56:19Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:56:21Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:56:20Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:23Z",
+       "conclusion": "success",
+       "name": "Checkout repository",
+       "number": 2,
+       "started_at": "2026-12-09T17:56:21Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:23Z",
+       "conclusion": "success",
+       "name": "Setup proxy for registries",
+       "number": 3,
+       "started_at": "2026-12-09T17:56:23Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:33Z",
+       "conclusion": "success",
+       "name": "Initialize CodeQL",
+       "number": 4,
+       "started_at": "2026-12-09T17:56:23Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:52Z",
+       "conclusion": "success",
+       "name": "Perform CodeQL Analysis",
+       "number": 5,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:53Z",
+       "conclusion": "success",
+       "name": "Post Perform CodeQL Analysis",
+       "number": 7,
+       "started_at": "2026-12-09T17:56:52Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:53Z",
+       "conclusion": "success",
+       "name": "Post Initialize CodeQL",
+       "number": 8,
+       "started_at": "2026-12-09T17:56:53Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:54Z",
+       "conclusion": "success",
+       "name": "Post Setup proxy for registries",
+       "number": 9,
+       "started_at": "2026-12-09T17:56:53Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:54Z",
+       "conclusion": "success",
+       "name": "Post Checkout repository",
+       "number": 10,
+       "started_at": "2026-12-09T17:56:54Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:54Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 11,
+       "started_at": "2026-12-09T17:56:54Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:57:12Z",
+     "conclusion": "success",
+     "id": 148531094060,
+     "name": "Analyze (javascript-typescript)",
+     "run_attempt": 1,
+     "run_id": 48367710412,
+     "started_at": "2026-12-09T17:56:19Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:56:21Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:56:20Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:22Z",
+       "conclusion": "success",
+       "name": "Checkout repository",
+       "number": 2,
+       "started_at": "2026-12-09T17:56:21Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:22Z",
+       "conclusion": "success",
+       "name": "Setup proxy for registries",
+       "number": 3,
+       "started_at": "2026-12-09T17:56:22Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:35Z",
+       "conclusion": "success",
+       "name": "Initialize CodeQL",
+       "number": 4,
+       "started_at": "2026-12-09T17:56:22Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:08Z",
+       "conclusion": "success",
+       "name": "Perform CodeQL Analysis",
+       "number": 5,
+       "started_at": "2026-12-09T17:56:35Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:08Z",
+       "conclusion": "success",
+       "name": "Post Perform CodeQL Analysis",
+       "number": 7,
+       "started_at": "2026-12-09T17:57:08Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:09Z",
+       "conclusion": "success",
+       "name": "Post Initialize CodeQL",
+       "number": 8,
+       "started_at": "2026-12-09T17:57:08Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:09Z",
+       "conclusion": "success",
+       "name": "Post Setup proxy for registries",
+       "number": 9,
+       "started_at": "2026-12-09T17:57:09Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:10Z",
+       "conclusion": "success",
+       "name": "Post Checkout repository",
+       "number": 10,
+       "started_at": "2026-12-09T17:57:09Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:10Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 11,
+       "started_at": "2026-12-09T17:57:10Z",
+       "status": "completed"
+      }
+     ]
+    }
+   ],
+   "total_count": 2
+  },
+  "headers": {
+   "x-ratelimit-remaining": "21",
+   "x-ratelimit-reset": "1796841895"
+  }
+ },
+ "https://api.github.com/repos/Don0909/reservas-excursiones-islandia/actions/runs/48367725753/attempts/1/jobs?per_page=100": {
+  "body": {
+   "jobs": [
+    {
+     "completed_at": "2026-12-09T17:56:30Z",
+     "conclusion": "success",
+     "id": 148531137885,
+     "name": "Detect changes",
+     "run_attempt": 1,
+     "run_id": 48367725753,
+     "started_at": "2026-12-09T17:56:23Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:56:25Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:56:24Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:26Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:56:25Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "success",
+       "name": "Run dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d",
+       "number": 3,
+       "started_at": "2026-12-09T17:56:26Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 6,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 7,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:57:41Z",
+     "conclusion": "success",
+     "id": 148531249885,
+     "name": "Guide app",
+     "run_attempt": 1,
+     "run_id": 48367725753,
+     "started_at": "2026-12-09T17:56:32Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:56:33Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:34Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:41Z",
+       "conclusion": "success",
+       "name": "Run actions/setup-node@v5",
+       "number": 3,
+       "started_at": "2026-12-09T17:56:34Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:54Z",
+       "conclusion": "success",
+       "name": "Run npm ci",
+       "number": 4,
+       "started_at": "2026-12-09T17:56:41Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:55Z",
+       "conclusion": "success",
+       "name": "Run npm run format:check",
+       "number": 5,
+       "started_at": "2026-12-09T17:56:54Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:57Z",
+       "conclusion": "success",
+       "name": "Run npm run lint",
+       "number": 6,
+       "started_at": "2026-12-09T17:56:55Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:58Z",
+       "conclusion": "success",
+       "name": "Run npm run typecheck",
+       "number": 7,
+       "started_at": "2026-12-09T17:56:57Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:15Z",
+       "conclusion": "success",
+       "name": "Run npm run test",
+       "number": 8,
+       "started_at": "2026-12-09T17:56:58Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:38Z",
+       "conclusion": "success",
+       "name": "Run npm run build:web",
+       "number": 9,
+       "started_at": "2026-12-09T17:57:15Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:38Z",
+       "conclusion": "success",
+       "name": "Post Run actions/setup-node@v5",
+       "number": 17,
+       "started_at": "2026-12-09T17:57:38Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:38Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 18,
+       "started_at": "2026-12-09T17:57:38Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:38Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 19,
+       "started_at": "2026-12-09T17:57:38Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:57:04Z",
+     "conclusion": "success",
+     "id": 148531249916,
+     "name": "Web",
+     "run_attempt": 1,
+     "run_id": 48367725753,
+     "started_at": "2026-12-09T17:56:32Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:56:33Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:56:32Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:35Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:36Z",
+       "conclusion": "success",
+       "name": "Run actions/setup-node@v5",
+       "number": 3,
+       "started_at": "2026-12-09T17:56:35Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:41Z",
+       "conclusion": "success",
+       "name": "Run npm ci",
+       "number": 4,
+       "started_at": "2026-12-09T17:56:36Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:43Z",
+       "conclusion": "success",
+       "name": "Run npm run format:check",
+       "number": 5,
+       "started_at": "2026-12-09T17:56:41Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:46Z",
+       "conclusion": "success",
+       "name": "Run npm run lint",
+       "number": 6,
+       "started_at": "2026-12-09T17:56:43Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:59Z",
+       "conclusion": "success",
+       "name": "Run npm run test",
+       "number": 7,
+       "started_at": "2026-12-09T17:56:46Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:02Z",
+       "conclusion": "success",
+       "name": "Run npm run build",
+       "number": 8,
+       "started_at": "2026-12-09T17:56:59Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:03Z",
+       "conclusion": "success",
+       "name": "Post Run actions/setup-node@v5",
+       "number": 15,
+       "started_at": "2026-12-09T17:57:02Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:03Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 16,
+       "started_at": "2026-12-09T17:57:03Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:03Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 17,
+       "started_at": "2026-12-09T17:57:03Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:56:54Z",
+     "conclusion": "success",
+     "id": 148531249935,
+     "name": "API",
+     "run_attempt": 1,
+     "run_id": 48367725753,
+     "started_at": "2026-12-09T17:56:32Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:56:34Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:36Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:56:34Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:42Z",
+       "conclusion": "success",
+       "name": "Run actions/setup-node@v5",
+       "number": 3,
+       "started_at": "2026-12-09T17:56:36Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:45Z",
+       "conclusion": "success",
+       "name": "Run npm ci",
+       "number": 4,
+       "started_at": "2026-12-09T17:56:42Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:46Z",
+       "conclusion": "success",
+       "name": "Run npm run format:check",
+       "number": 5,
+       "started_at": "2026-12-09T17:56:45Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:47Z",
+       "conclusion": "success",
+       "name": "Run npm run lint",
+       "number": 6,
+       "started_at": "2026-12-09T17:56:46Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:50Z",
+       "conclusion": "success",
+       "name": "Run npm run test",
+       "number": 7,
+       "started_at": "2026-12-09T17:56:47Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:51Z",
+       "conclusion": "success",
+       "name": "Run npm run build",
+       "number": 8,
+       "started_at": "2026-12-09T17:56:50Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:51Z",
+       "conclusion": "success",
+       "name": "Post Run actions/setup-node@v5",
+       "number": 15,
+       "started_at": "2026-12-09T17:56:51Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:51Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 16,
+       "started_at": "2026-12-09T17:56:51Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:51Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 17,
+       "started_at": "2026-12-09T17:56:51Z",
+       "status": "completed"
+      }
+     ]
+    }
+   ],
+   "total_count": 4
+  },
+  "headers": {
+   "x-ratelimit-remaining": "22",
+   "x-ratelimit-reset": "1796841895"
+  }
+ },
+ "https://api.github.com/repos/Don0909/reservas-excursiones-islandia/actions/runs/48367729196/attempts/1/jobs?per_page=100": {
+  "body": {
+   "jobs": [
+    {
+     "completed_at": "2026-12-09T17:57:16Z",
+     "conclusion": "success",
+     "id": 148531161200,
+     "name": "github-advanced-security",
+     "run_attempt": 1,
+     "run_id": 48367729196,
+     "started_at": "2026-12-09T17:56:25Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:56:26Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "success",
+       "name": "Initialize",
+       "number": 2,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "skipped",
+       "name": "Validate runner OS",
+       "number": 3,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "skipped",
+       "name": "Validate firewall settings (Linux)",
+       "number": 4,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "skipped",
+       "name": "Validate firewall settings (Windows)",
+       "number": 5,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "success",
+       "name": "Pre-cache Playwright MCP server in the background (Linux)",
+       "number": 6,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:27Z",
+       "conclusion": "skipped",
+       "name": "Pre-cache Playwright MCP server in the background (Windows)",
+       "number": 7,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:33Z",
+       "conclusion": "success",
+       "name": "Prepare Copilot (Linux)",
+       "number": 8,
+       "started_at": "2026-12-09T17:56:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:33Z",
+       "conclusion": "skipped",
+       "name": "Prepare Copilot (Windows)",
+       "number": 9,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:33Z",
+       "conclusion": "success",
+       "name": "Download Autofind (Linux)",
+       "number": 10,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:33Z",
+       "conclusion": "skipped",
+       "name": "Download Autofind (Windows)",
+       "number": 11,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:34Z",
+       "conclusion": "success",
+       "name": "Generate agent firewall CA (Linux)",
+       "number": 12,
+       "started_at": "2026-12-09T17:56:33Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:35Z",
+       "conclusion": "success",
+       "name": "Start MCP Servers (Linux)",
+       "number": 13,
+       "started_at": "2026-12-09T17:56:34Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:35Z",
+       "conclusion": "skipped",
+       "name": "Start MCP Servers (Windows)",
+       "number": 14,
+       "started_at": "2026-12-09T17:56:35Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:37Z",
+       "conclusion": "success",
+       "name": "Setup Agent (Linux)",
+       "number": 15,
+       "started_at": "2026-12-09T17:56:35Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:37Z",
+       "conclusion": "skipped",
+       "name": "Setup Agent (Windows)",
+       "number": 16,
+       "started_at": "2026-12-09T17:56:37Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:37Z",
+       "conclusion": "success",
+       "name": "Download git-proxy (Linux)",
+       "number": 17,
+       "started_at": "2026-12-09T17:56:37Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:56:37Z",
+       "conclusion": "skipped",
+       "name": "Download git-proxy (Windows)",
+       "number": 18,
+       "started_at": "2026-12-09T17:56:37Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:06Z",
+       "conclusion": "success",
+       "name": "Processing Request (Linux)",
+       "number": 19,
+       "started_at": "2026-12-09T17:56:37Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:06Z",
+       "conclusion": "skipped",
+       "name": "Processing Request (Windows)",
+       "number": 20,
+       "started_at": "2026-12-09T17:57:06Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:07Z",
+       "conclusion": "success",
+       "name": "Clean Up (Linux)",
+       "number": 21,
+       "started_at": "2026-12-09T17:57:06Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:07Z",
+       "conclusion": "skipped",
+       "name": "Clean Up (Windows)",
+       "number": 22,
+       "started_at": "2026-12-09T17:57:07Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:07Z",
+       "conclusion": "skipped",
+       "name": "[Optional] Archive Details",
+       "number": 23,
+       "started_at": "2026-12-09T17:57:07Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:07Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 24,
+       "started_at": "2026-12-09T17:57:07Z",
+       "status": "completed"
+      }
+     ]
+    }
+   ],
+   "total_count": 1
+  },
+  "headers": {
+   "x-ratelimit-remaining": "23",
+   "x-ratelimit-reset": "1796841895"
+  }
+ },
+ "https://api.github.com/repos/Don0909/reservas-excursiones-islandia/actions/runs/48368035479/attempts/1/jobs?per_page=100": {
+  "body": {
+   "jobs": [
+    {
+     "completed_at": "2026-12-09T17:57:59Z",
+     "conclusion": "success",
+     "id": 148532252968,
+     "name": "Detect changes",
+     "run_attempt": 1,
+     "run_id": 48368035479,
+     "started_at": "2026-12-09T17:57:55Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:57:56Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:57:55Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:57Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:57:56Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:57Z",
+       "conclusion": "success",
+       "name": "Run dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d",
+       "number": 3,
+       "started_at": "2026-12-09T17:57:57Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:58Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 6,
+       "started_at": "2026-12-09T17:57:57Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:58Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 7,
+       "started_at": "2026-12-09T17:57:58Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:58:26Z",
+     "conclusion": "success",
+     "id": 148532377869,
+     "name": "Web",
+     "run_attempt": 1,
+     "run_id": 48368035479,
+     "started_at": "2026-12-09T17:58:07Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:58:08Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:58:07Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:08Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:58:08Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:10Z",
+       "conclusion": "success",
+       "name": "Run actions/setup-node@v5",
+       "number": 3,
+       "started_at": "2026-12-09T17:58:08Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:12Z",
+       "conclusion": "success",
+       "name": "Run npm ci",
+       "number": 4,
+       "started_at": "2026-12-09T17:58:10Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:12Z",
+       "conclusion": "success",
+       "name": "Run npm run format:check",
+       "number": 5,
+       "started_at": "2026-12-09T17:58:12Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:14Z",
+       "conclusion": "success",
+       "name": "Run npm run lint",
+       "number": 6,
+       "started_at": "2026-12-09T17:58:12Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:22Z",
+       "conclusion": "success",
+       "name": "Run npm run test",
+       "number": 7,
+       "started_at": "2026-12-09T17:58:14Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:24Z",
+       "conclusion": "success",
+       "name": "Run npm run build",
+       "number": 8,
+       "started_at": "2026-12-09T17:58:22Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:24Z",
+       "conclusion": "success",
+       "name": "Post Run actions/setup-node@v5",
+       "number": 15,
+       "started_at": "2026-12-09T17:58:24Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:24Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 16,
+       "started_at": "2026-12-09T17:58:24Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:24Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 17,
+       "started_at": "2026-12-09T17:58:24Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:58:22Z",
+     "conclusion": "success",
+     "id": 148532378078,
+     "name": "API",
+     "run_attempt": 1,
+     "run_id": 48368035479,
+     "started_at": "2026-12-09T17:58:07Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:58:08Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:58:07Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:09Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:58:08Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:11Z",
+       "conclusion": "success",
+       "name": "Run actions/setup-node@v5",
+       "number": 3,
+       "started_at": "2026-12-09T17:58:09Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:14Z",
+       "conclusion": "success",
+       "name": "Run npm ci",
+       "number": 4,
+       "started_at": "2026-12-09T17:58:11Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:14Z",
+       "conclusion": "success",
+       "name": "Run npm run format:check",
+       "number": 5,
+       "started_at": "2026-12-09T17:58:14Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:16Z",
+       "conclusion": "success",
+       "name": "Run npm run lint",
+       "number": 6,
+       "started_at": "2026-12-09T17:58:14Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:18Z",
+       "conclusion": "success",
+       "name": "Run npm run test",
+       "number": 7,
+       "started_at": "2026-12-09T17:58:16Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:20Z",
+       "conclusion": "success",
+       "name": "Run npm run build",
+       "number": 8,
+       "started_at": "2026-12-09T17:58:18Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:20Z",
+       "conclusion": "success",
+       "name": "Post Run actions/setup-node@v5",
+       "number": 15,
+       "started_at": "2026-12-09T17:58:20Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:20Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 16,
+       "started_at": "2026-12-09T17:58:20Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:20Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 17,
+       "started_at": "2026-12-09T17:58:20Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:59:43Z",
+     "conclusion": "success",
+     "id": 148532378173,
+     "name": "Guide app",
+     "run_attempt": 1,
+     "run_id": 48368035479,
+     "started_at": "2026-12-09T17:58:07Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:58:09Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:58:08Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:11Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:58:09Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:20Z",
+       "conclusion": "success",
+       "name": "Run actions/setup-node@v5",
+       "number": 3,
+       "started_at": "2026-12-09T17:58:11Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:44Z",
+       "conclusion": "success",
+       "name": "Run npm ci",
+       "number": 4,
+       "started_at": "2026-12-09T17:58:20Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:45Z",
+       "conclusion": "success",
+       "name": "Run npm run format:check",
+       "number": 5,
+       "started_at": "2026-12-09T17:58:44Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:47Z",
+       "conclusion": "success",
+       "name": "Run npm run lint",
+       "number": 6,
+       "started_at": "2026-12-09T17:58:45Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:49Z",
+       "conclusion": "success",
+       "name": "Run npm run typecheck",
+       "number": 7,
+       "started_at": "2026-12-09T17:58:47Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:10Z",
+       "conclusion": "success",
+       "name": "Run npm run test",
+       "number": 8,
+       "started_at": "2026-12-09T17:58:49Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:41Z",
+       "conclusion": "success",
+       "name": "Run npm run build:web",
+       "number": 9,
+       "started_at": "2026-12-09T17:59:10Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:41Z",
+       "conclusion": "success",
+       "name": "Post Run actions/setup-node@v5",
+       "number": 17,
+       "started_at": "2026-12-09T17:59:41Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:41Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 18,
+       "started_at": "2026-12-09T17:59:41Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:41Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 19,
+       "started_at": "2026-12-09T17:59:41Z",
+       "status": "completed"
+      }
+     ]
+    }
+   ],
+   "total_count": 4
+  },
+  "headers": {
+   "x-ratelimit-remaining": "24",
+   "x-ratelimit-reset": "1796841895"
+  }
+ },
+ "https://api.github.com/repos/Don0909/reservas-excursiones-islandia/actions/runs/48368035523/attempts/1/jobs?per_page=100": {
+  "body": {
+   "jobs": [
+    {
+     "completed_at": "2026-12-09T18:00:01Z",
+     "conclusion": "success",
+     "id": 148532252578,
+     "name": "Build demo",
+     "run_attempt": 1,
+     "run_id": 48368035523,
+     "started_at": "2026-12-09T17:57:55Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:57:57Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:57:56Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:57:58Z",
+       "conclusion": "success",
+       "name": "Run actions/checkout@v5",
+       "number": 2,
+       "started_at": "2026-12-09T17:57:57Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:05Z",
+       "conclusion": "success",
+       "name": "Run actions/setup-node@v5",
+       "number": 3,
+       "started_at": "2026-12-09T17:57:58Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:10Z",
+       "conclusion": "success",
+       "name": "Run npm ci",
+       "number": 4,
+       "started_at": "2026-12-09T17:58:05Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:13Z",
+       "conclusion": "success",
+       "name": "Run npm run lint",
+       "number": 5,
+       "started_at": "2026-12-09T17:58:10Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:27Z",
+       "conclusion": "success",
+       "name": "Run npm run test",
+       "number": 6,
+       "started_at": "2026-12-09T17:58:13Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:30Z",
+       "conclusion": "success",
+       "name": "Run npm run build:demo",
+       "number": 7,
+       "started_at": "2026-12-09T17:58:27Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:30Z",
+       "conclusion": "success",
+       "name": "Run cp dist/index.html dist/404.html",
+       "number": 8,
+       "started_at": "2026-12-09T17:58:30Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:24Z",
+       "conclusion": "success",
+       "name": "Build the guide app for the web",
+       "number": 9,
+       "started_at": "2026-12-09T17:58:30Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:26Z",
+       "conclusion": "success",
+       "name": "Run actions/upload-pages-artifact@v3",
+       "number": 10,
+       "started_at": "2026-12-09T17:59:24Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:26Z",
+       "conclusion": "success",
+       "name": "Post Run actions/setup-node@v5",
+       "number": 19,
+       "started_at": "2026-12-09T17:59:26Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:26Z",
+       "conclusion": "success",
+       "name": "Post Run actions/checkout@v5",
+       "number": 20,
+       "started_at": "2026-12-09T17:59:26Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:59:26Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 21,
+       "started_at": "2026-12-09T17:59:26Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T18:00:21Z",
+     "conclusion": "success",
+     "id": 148533794469,
+     "name": "Deploy to GitHub Pages",
+     "run_attempt": 1,
+     "run_id": 48368035523,
+     "started_at": "2026-12-09T18:00:06Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T18:00:09Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T18:00:07Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T18:00:19Z",
+       "conclusion": "success",
+       "name": "Run actions/deploy-pages@v4",
+       "number": 2,
+       "started_at": "2026-12-09T18:00:09Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T18:00:19Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 3,
+       "started_at": "2026-12-09T18:00:19Z",
+       "status": "completed"
+      }
+     ]
+    }
+   ],
+   "total_count": 2
+  },
+  "headers": {
+   "x-ratelimit-remaining": "25",
+   "x-ratelimit-reset": "1796841895"
+  }
+ },
+ "https://api.github.com/repos/Don0909/reservas-excursiones-islandia/actions/runs/48368036627/attempts/1/jobs?per_page=100": {
+  "body": {
+   "jobs": [
+    {
+     "completed_at": "2026-12-09T17:58:41Z",
+     "conclusion": "success",
+     "id": 148532267717,
+     "name": "Analyze (actions)",
+     "run_attempt": 1,
+     "run_id": 48368036627,
+     "started_at": "2026-12-09T17:57:56Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:57:59Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:57:57Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:00Z",
+       "conclusion": "success",
+       "name": "Checkout repository",
+       "number": 2,
+       "started_at": "2026-12-09T17:57:59Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:00Z",
+       "conclusion": "success",
+       "name": "Setup proxy for registries",
+       "number": 3,
+       "started_at": "2026-12-09T17:58:00Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:10Z",
+       "conclusion": "success",
+       "name": "Initialize CodeQL",
+       "number": 4,
+       "started_at": "2026-12-09T17:58:00Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:36Z",
+       "conclusion": "success",
+       "name": "Perform CodeQL Analysis",
+       "number": 5,
+       "started_at": "2026-12-09T17:58:10Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:36Z",
+       "conclusion": "success",
+       "name": "Post Perform CodeQL Analysis",
+       "number": 7,
+       "started_at": "2026-12-09T17:58:36Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:37Z",
+       "conclusion": "success",
+       "name": "Post Initialize CodeQL",
+       "number": 8,
+       "started_at": "2026-12-09T17:58:36Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:38Z",
+       "conclusion": "success",
+       "name": "Post Setup proxy for registries",
+       "number": 9,
+       "started_at": "2026-12-09T17:58:37Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:38Z",
+       "conclusion": "success",
+       "name": "Post Checkout repository",
+       "number": 10,
+       "started_at": "2026-12-09T17:58:38Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:38Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 11,
+       "started_at": "2026-12-09T17:58:38Z",
+       "status": "completed"
+      }
+     ]
+    },
+    {
+     "completed_at": "2026-12-09T17:58:58Z",
+     "conclusion": "success",
+     "id": 148532268249,
+     "name": "Analyze (javascript-typescript)",
+     "run_attempt": 1,
+     "run_id": 48368036627,
+     "started_at": "2026-12-09T17:57:57Z",
+     "status": "completed",
+     "steps": [
+      {
+       "completed_at": "2026-12-09T17:58:00Z",
+       "conclusion": "success",
+       "name": "Set up job",
+       "number": 1,
+       "started_at": "2026-12-09T17:57:58Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:03Z",
+       "conclusion": "success",
+       "name": "Checkout repository",
+       "number": 2,
+       "started_at": "2026-12-09T17:58:00Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:04Z",
+       "conclusion": "success",
+       "name": "Setup proxy for registries",
+       "number": 3,
+       "started_at": "2026-12-09T17:58:03Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:15Z",
+       "conclusion": "success",
+       "name": "Initialize CodeQL",
+       "number": 4,
+       "started_at": "2026-12-09T17:58:04Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:54Z",
+       "conclusion": "success",
+       "name": "Perform CodeQL Analysis",
+       "number": 5,
+       "started_at": "2026-12-09T17:58:15Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:55Z",
+       "conclusion": "success",
+       "name": "Post Perform CodeQL Analysis",
+       "number": 7,
+       "started_at": "2026-12-09T17:58:54Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:56Z",
+       "conclusion": "success",
+       "name": "Post Initialize CodeQL",
+       "number": 8,
+       "started_at": "2026-12-09T17:58:55Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:56Z",
+       "conclusion": "success",
+       "name": "Post Setup proxy for registries",
+       "number": 9,
+       "started_at": "2026-12-09T17:58:56Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:56Z",
+       "conclusion": "success",
+       "name": "Post Checkout repository",
+       "number": 10,
+       "started_at": "2026-12-09T17:58:56Z",
+       "status": "completed"
+      },
+      {
+       "completed_at": "2026-12-09T17:58:56Z",
+       "conclusion": "success",
+       "name": "Complete job",
+       "number": 11,
+       "started_at": "2026-12-09T17:58:56Z",
+       "status": "completed"
+      }
+     ]
+    }
+   ],
+   "total_count": 2
+  },
+  "headers": {
+   "x-ratelimit-remaining": "26",
+   "x-ratelimit-reset": "1796841895"
+  }
+ },
+ "https://api.github.com/repos/Don0909/reservas-excursiones-islandia/actions/runs?per_page=6": {
+  "body": {
+   "total_count": 92,
+   "workflow_runs": [
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-09T17:57:53Z",
+     "display_title": "Push on main",
+     "event": "dynamic",
+     "head_branch": "main",
+     "head_sha": "bf4d5269941a213337ae831a263ce717f1265515",
+     "id": 48368036627,
+     "name": "Push on main",
+     "path": "dynamic/github-code-scanning/codeql",
+     "run_attempt": 1,
+     "run_started_at": "2026-12-09T17:57:53Z",
+     "status": "completed",
+     "updated_at": "2026-12-09T17:58:59Z"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-09T17:57:52Z",
+     "display_title": "Merge pull request #12 from Don0909/ci/run-only-changed-packages",
+     "event": "push",
+     "head_branch": "main",
+     "head_sha": "bf4d5269941a213337ae831a263ce717f1265515",
+     "id": 48368035523,
+     "name": "Deploy demo",
+     "path": ".github/workflows/pages.yml",
+     "run_attempt": 1,
+     "run_started_at": "2026-12-09T17:57:52Z",
+     "status": "completed",
+     "updated_at": "2026-12-09T18:00:22Z"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-09T17:57:52Z",
+     "display_title": "Merge pull request #12 from Don0909/ci/run-only-changed-packages",
+     "event": "push",
+     "head_branch": "main",
+     "head_sha": "bf4d5269941a213337ae831a263ce717f1265515",
+     "id": 48368035479,
+     "name": "CI",
+     "path": ".github/workflows/ci.yml",
+     "run_attempt": 1,
+     "run_started_at": "2026-12-09T17:57:52Z",
+     "status": "completed",
+     "updated_at": "2026-12-09T17:59:44Z"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-09T17:56:21Z",
+     "display_title": "Code scanning AI findings on PR #12",
+     "event": "dynamic",
+     "head_branch": "ci/run-only-changed-packages",
+     "head_sha": "b0268980ea4a66cfa6900c2db88a7e7fca9351cf",
+     "id": 48367729196,
+     "name": "Code scanning AI findings on PR #12",
+     "path": "dynamic/agents/github-advanced-security",
+     "run_attempt": 1,
+     "run_started_at": "2026-12-09T17:56:21Z",
+     "status": "completed",
+     "updated_at": "2026-12-09T17:57:17Z"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-09T17:56:20Z",
+     "display_title": "CI: run only the checks for the parts that changed",
+     "event": "pull_request",
+     "head_branch": "ci/run-only-changed-packages",
+     "head_sha": "b0268980ea4a66cfa6900c2db88a7e7fca9351cf",
+     "id": 48367725753,
+     "name": "CI",
+     "path": ".github/workflows/ci.yml",
+     "run_attempt": 1,
+     "run_started_at": "2026-12-09T17:56:20Z",
+     "status": "completed",
+     "updated_at": "2026-12-09T17:57:41Z"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-09T17:56:16Z",
+     "display_title": "PR #12",
+     "event": "dynamic",
+     "head_branch": "refs/pull/12/head",
+     "head_sha": "b0268980ea4a66cfa6900c2db88a7e7fca9351cf",
+     "id": 48367710412,
+     "name": "PR #12",
+     "path": "dynamic/github-code-scanning/codeql",
+     "run_attempt": 1,
+     "run_started_at": "2026-12-09T17:56:16Z",
+     "status": "completed",
+     "updated_at": "2026-12-09T17:57:12Z"
+    }
+   ]
+  },
+  "headers": {
+   "link": "<https://api.github.com/repositories/1469567677/actions/runs?per_page=6&page=2>; rel=\"next\", <https://api.github.com/repositories/1469567677/actions/runs?per_page=6&page=16>; rel=\"last\"",
+   "x-ratelimit-remaining": "27",
+   "x-ratelimit-reset": "1796841895"
+  }
+ }
+}
