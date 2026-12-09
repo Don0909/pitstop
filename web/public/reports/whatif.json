@@ -1,0 +1,606 @@
+[
+ {
+  "repo": "Don0909/reservas-excursiones-islandia",
+  "rules": "# The change shipped in Iceland Excursions PR #12, replayed over the runs before it:\n# each job runs only when the files it checks change. Every run now waits for a\n# change detector first, which took 7 s in that PR.\nname = \"Iceland Excursions: run only the checks for the parts that changed\"\nextra_job_seconds = 7\nbefore = \"2026-12-09T17:56:00Z\"  # PR #12 itself; later runs already have the filters\n\n[[only_if_changed]]\nworkflow = \"CI\"\njob = \"API\"\npaths = [\"api/**\", \".github/workflows/ci.yml\", \".nvmrc\"]\n\n[[only_if_changed]]\nworkflow = \"CI\"\njob = \"Web\"\npaths = [\"web/**\", \".github/workflows/ci.yml\", \".nvmrc\"]\n\n[[only_if_changed]]\nworkflow = \"CI\"\njob = \"Guide app\"\npaths = [\"mobile/**\", \"web/src/**\", \".github/workflows/ci.yml\", \".nvmrc\"]\n",
+  "scenario": "Iceland Excursions: run only the checks for the parts that changed",
+  "runs": 18,
+  "runs_with_no_jobs": 4,
+  "missing_commits": 0,
+  "job_seconds_before": 1235.0,
+  "job_seconds_after": 794.0,
+  "job_seconds_saved_pct": 35.7,
+  "wait_seconds_before": 777.0,
+  "wait_seconds_after": 648.0,
+  "wait_saved_pct": 16.6,
+  "jobs": [
+   "API",
+   "Guide app",
+   "Web"
+  ],
+  "runs_detail": [
+   {
+    "run_id": 46271219524,
+    "head_sha": "d1593ba1c85cf5f41d535dfcfae69cb85ff57dd1",
+    "title": "CI: lint, tests y build en GitHub Actions",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 16.0,
+      "after": 16.0
+     },
+     {
+      "name": "Web",
+      "before": 36.0,
+      "after": 36.0
+     }
+    ]
+   },
+   {
+    "run_id": 46273086651,
+    "head_sha": "0631077f5afec5023740575d8051b7a69685256f",
+    "title": "API: migraciones e idempotencia en la creaci\u00f3n de reservas",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 17.0,
+      "after": 17.0
+     },
+     {
+      "name": "Web",
+      "before": 20.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 46349243512,
+    "head_sha": "abd46f8496d778a6497f3f40e68fe657704ce0aa",
+    "title": "Web: clave de idempotencia y peticiones siempre intentadas sin red",
+    "jobs": [
+     {
+      "name": "Web",
+      "before": 32.0,
+      "after": 32.0
+     },
+     {
+      "name": "API",
+      "before": 24.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 46350777033,
+    "head_sha": "b04736e1c8114726f1a8363684c8decc60a944bb",
+    "title": "Add README",
+    "jobs": [
+     {
+      "name": "Web",
+      "before": 36.0,
+      "after": 0
+     },
+     {
+      "name": "API",
+      "before": 19.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 46741923888,
+    "head_sha": "5f0c87a87ef6c3cf5fd77111da32499ab38ed272",
+    "title": "Web: modo demostraci\u00f3n y publicaci\u00f3n en GitHub Pages",
+    "jobs": [
+     {
+      "name": "Web",
+      "before": 26.0,
+      "after": 26.0
+     },
+     {
+      "name": "API",
+      "before": 14.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 46801758471,
+    "head_sha": "681813f76f09c3517b52be5dd1bf814b7399b661",
+    "title": "Fix: precio guardado en la reserva, datos bloqueados tras fallo incie\u2026",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 20.0,
+      "after": 20.0
+     },
+     {
+      "name": "Web",
+      "before": 17.0,
+      "after": 17.0
+     }
+    ]
+   },
+   {
+    "run_id": 46805577229,
+    "head_sha": "4b42a4c81ee83aeddee19a6f5bec86ef6fa0557d",
+    "title": "Web: mover el import de BookingForm a su sitio",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 18.0,
+      "after": 0
+     },
+     {
+      "name": "Web",
+      "before": 26.0,
+      "after": 26.0
+     }
+    ]
+   },
+   {
+    "run_id": 46805751215,
+    "head_sha": "300f07c8f51f22def345a42616f24b1b04dfc5d4",
+    "title": "Merge pull request #1 from Don0909/dependabot/npm_and_yarn/web/cross-\u2026",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 18.0,
+      "after": 0
+     },
+     {
+      "name": "Web",
+      "before": 26.0,
+      "after": 26.0
+     }
+    ]
+   },
+   {
+    "run_id": 46815441089,
+    "head_sha": "6b47844a96ed10539c2644c1a63dbd6e5bbcfd06",
+    "title": "README: enlace a la demo publicada y limitaci\u00f3n actualizada",
+    "jobs": [
+     {
+      "name": "Web",
+      "before": 29.0,
+      "after": 0
+     },
+     {
+      "name": "API",
+      "before": 15.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 47419496768,
+    "head_sha": "f053a7a9fee75b5f0778519cc29aa1fd1775d9ec",
+    "title": "Merge pull request #2 from Don0909/feature/operator-dashboard",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 15.0,
+      "after": 15.0
+     },
+     {
+      "name": "Web",
+      "before": 26.0,
+      "after": 26.0
+     }
+    ]
+   },
+   {
+    "run_id": 47420380873,
+    "head_sha": "c33787bc6368335736468dd320ee44407c4c70ac",
+    "title": "Merge pull request #3 from Don0909/dependabot/npm_and_yarn/api/npm_an\u2026",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 19.0,
+      "after": 19.0
+     },
+     {
+      "name": "Web",
+      "before": 29.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 47420766618,
+    "head_sha": "6dd97e9570ec66a82f30a872dddbe44823ca1905",
+    "title": "Merge pull request #4 from Don0909/fix/cross-spawn-audit",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 19.0,
+      "after": 0
+     },
+     {
+      "name": "Web",
+      "before": 20.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 47425676748,
+    "head_sha": "c04416cd1a37462016abafbfbd36a72e15a109f8",
+    "title": "Merge pull request #6 from Don0909/docs/related-project",
+    "jobs": [
+     {
+      "name": "Web",
+      "before": 29.0,
+      "after": 29.0
+     },
+     {
+      "name": "API",
+      "before": 16.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 47464203301,
+    "head_sha": "ec10167b1ee1b107a158b48f0cb995d0de90c183",
+    "title": "Merge pull request #7 from Don0909/feature/guide-app",
+    "jobs": [
+     {
+      "name": "Guide app",
+      "before": 72.0,
+      "after": 72.0
+     },
+     {
+      "name": "Web",
+      "before": 32.0,
+      "after": 32.0
+     },
+     {
+      "name": "API",
+      "before": 14.0,
+      "after": 14.0
+     }
+    ]
+   },
+   {
+    "run_id": 47471938943,
+    "head_sha": "785a88374e0181d620cffeb563a6a68880e4d2fd",
+    "title": "Merge pull request #8 from Don0909/dependabot/npm_and_yarn/api/npm_an\u2026",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 22.0,
+      "after": 22.0
+     },
+     {
+      "name": "Guide app",
+      "before": 90.0,
+      "after": 0
+     },
+     {
+      "name": "Web",
+      "before": 33.0,
+      "after": 33.0
+     }
+    ]
+   },
+   {
+    "run_id": 47472714662,
+    "head_sha": "6898999017948d113d4531ddcbd568df4beaf4ca",
+    "title": "Merge pull request #9 from Don0909/docs/review-apps",
+    "jobs": [
+     {
+      "name": "API",
+      "before": 10.0,
+      "after": 0
+     },
+     {
+      "name": "Guide app",
+      "before": 69.0,
+      "after": 69.0
+     },
+     {
+      "name": "Web",
+      "before": 30.0,
+      "after": 30.0
+     }
+    ]
+   },
+   {
+    "run_id": 47476067414,
+    "head_sha": "f731c0dba0b746a4ec4604b55c3d320059a1b1ab",
+    "title": "Merge pull request #10 from Don0909/fix/dependency-alerts",
+    "jobs": [
+     {
+      "name": "Guide app",
+      "before": 91.0,
+      "after": 91.0
+     },
+     {
+      "name": "API",
+      "before": 13.0,
+      "after": 0
+     },
+     {
+      "name": "Web",
+      "before": 34.0,
+      "after": 0
+     }
+    ]
+   },
+   {
+    "run_id": 47538419621,
+    "head_sha": "28e0595f420aae780c69f817e1327580c21ae6be",
+    "title": "Merge pull request #11 from Don0909/docs/video-walkthrough",
+    "jobs": [
+     {
+      "name": "Guide app",
+      "before": 100.0,
+      "after": 0
+     },
+     {
+      "name": "Web",
+      "before": 25.0,
+      "after": 0
+     },
+     {
+      "name": "API",
+      "before": 18.0,
+      "after": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "repo": "Don0909/vessel-data-dashboard",
+  "rules": "# Logn downloads the same Chromium for its end-to-end tests on every run.\n# With the browser cached, restoring it is assumed to take a quarter of the time.\nname = \"Logn: cache the Playwright browser\"\n\n[[speed_up_step]]\nworkflow = \"CI\"\njob = \"End-to-end\"\nstep = \"Run npx playwright install --with-deps chromium\"\nkeep = 0.25\n",
+  "scenario": "Logn: cache the Playwright browser",
+  "runs": 10,
+  "runs_with_no_jobs": 0,
+  "missing_commits": 0,
+  "job_seconds_before": 1901.0,
+  "job_seconds_after": 1771.3,
+  "job_seconds_saved_pct": 6.8,
+  "wait_seconds_before": 1124.0,
+  "wait_seconds_after": 994.3,
+  "wait_saved_pct": 11.5,
+  "jobs": [
+   "End-to-end",
+   "Generator",
+   "Mobile",
+   "Web"
+  ],
+  "runs_detail": [
+   {
+    "run_id": 46819830458,
+    "head_sha": "70616c7500eaf9ae3d17bfc655424fe16e33f318",
+    "title": "Web: el detalle del viaje y Leaflet se cargan bajo demanda",
+    "jobs": [
+     {
+      "name": "Generator",
+      "before": 6.0,
+      "after": 6.0
+     },
+     {
+      "name": "Web",
+      "before": 21.0,
+      "after": 21.0
+     }
+    ]
+   },
+   {
+    "run_id": 47030054331,
+    "head_sha": "d31c6fdd034055d0a15fae76890dd7818fb9830e",
+    "title": "README del redise\u00f1o Logn, con capturas de las cuatro pantallas",
+    "jobs": [
+     {
+      "name": "Generator",
+      "before": 24.0,
+      "after": 24.0
+     },
+     {
+      "name": "Web",
+      "before": 23.0,
+      "after": 23.0
+     }
+    ]
+   },
+   {
+    "run_id": 47034655012,
+    "head_sha": "11670fa7c9eacdbf5bfda1cacbb14f30e2a470d8",
+    "title": "README: recorrido animado de la demo",
+    "jobs": [
+     {
+      "name": "Generator",
+      "before": 30.0,
+      "after": 30.0
+     },
+     {
+      "name": "Web",
+      "before": 30.0,
+      "after": 30.0
+     }
+    ]
+   },
+   {
+    "run_id": 47247134647,
+    "head_sha": "12a2d87cde0d0de1ff9e879106906f669b44e564",
+    "title": "Fusiona polish: entrada guiada, semana a semana, Live, e2e y notas de\u2026",
+    "jobs": [
+     {
+      "name": "End-to-end",
+      "before": 191.0,
+      "after": 158.8
+     },
+     {
+      "name": "Web",
+      "before": 31.0,
+      "after": 31.0
+     },
+     {
+      "name": "Generator",
+      "before": 34.0,
+      "after": 34.0
+     }
+    ]
+   },
+   {
+    "run_id": 47425706205,
+    "head_sha": "3c3f128c413da13559b3cb726c663da1b47517b3",
+    "title": "Merge pull request #1 from Don0909/docs/related-project",
+    "jobs": [
+     {
+      "name": "Generator",
+      "before": 19.0,
+      "after": 19.0
+     },
+     {
+      "name": "End-to-end",
+      "before": 170.0,
+      "after": 155.0
+     },
+     {
+      "name": "Web",
+      "before": 27.0,
+      "after": 27.0
+     }
+    ]
+   },
+   {
+    "run_id": 47444139107,
+    "head_sha": "c5d090edb189ae26b82d06c7cdd12f28952dabc2",
+    "title": "Merge pull request #2 from Don0909/feature/mobile-app",
+    "jobs": [
+     {
+      "name": "Mobile",
+      "before": 62.0,
+      "after": 62.0
+     },
+     {
+      "name": "Web",
+      "before": 28.0,
+      "after": 28.0
+     },
+     {
+      "name": "Generator",
+      "before": 28.0,
+      "after": 28.0
+     },
+     {
+      "name": "End-to-end",
+      "before": 158.0,
+      "after": 144.5
+     }
+    ]
+   },
+   {
+    "run_id": 47451611490,
+    "head_sha": "e9fc7a317ab2076f1aae2d717a6882ba06846f81",
+    "title": "Merge pull request #3 from Don0909/fix/trip-map-line",
+    "jobs": [
+     {
+      "name": "Generator",
+      "before": 27.0,
+      "after": 27.0
+     },
+     {
+      "name": "Mobile",
+      "before": 83.0,
+      "after": 83.0
+     },
+     {
+      "name": "Web",
+      "before": 29.0,
+      "after": 29.0
+     },
+     {
+      "name": "End-to-end",
+      "before": 167.0,
+      "after": 151.2
+     }
+    ]
+   },
+   {
+    "run_id": 47467119364,
+    "head_sha": "89182c580d371838e85d954b308ecb3a33f252e5",
+    "title": "Merge pull request #5 from Don0909/docs/review-apps",
+    "jobs": [
+     {
+      "name": "Generator",
+      "before": 28.0,
+      "after": 28.0
+     },
+     {
+      "name": "Web",
+      "before": 26.0,
+      "after": 26.0
+     },
+     {
+      "name": "End-to-end",
+      "before": 119.0,
+      "after": 95.8
+     },
+     {
+      "name": "Mobile",
+      "before": 68.0,
+      "after": 68.0
+     }
+    ]
+   },
+   {
+    "run_id": 47476050298,
+    "head_sha": "adbbd562eecc07a3217d3c1ebf25b5dcb7b7351b",
+    "title": "Merge pull request #6 from Don0909/visuals/demo-gif",
+    "jobs": [
+     {
+      "name": "Mobile",
+      "before": 55.0,
+      "after": 55.0
+     },
+     {
+      "name": "Generator",
+      "before": 27.0,
+      "after": 27.0
+     },
+     {
+      "name": "End-to-end",
+      "before": 133.0,
+      "after": 118.0
+     },
+     {
+      "name": "Web",
+      "before": 36.0,
+      "after": 36.0
+     }
+    ]
+   },
+   {
+    "run_id": 47538400331,
+    "head_sha": "026bd5d5ec8a9d2473047616c8b6aae3ebde6437",
+    "title": "Merge pull request #8 from Don0909/docs/video-walkthrough",
+    "jobs": [
+     {
+      "name": "Mobile",
+      "before": 54.0,
+      "after": 54.0
+     },
+     {
+      "name": "End-to-end",
+      "before": 111.0,
+      "after": 96.0
+     },
+     {
+      "name": "Web",
+      "before": 36.0,
+      "after": 36.0
+     },
+     {
+      "name": "Generator",
+      "before": 20.0,
+      "after": 20.0
+     }
+    ]
+   }
+  ]
+ }
+]

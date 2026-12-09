@@ -1,0 +1,225 @@
+{
+ "name": "Don0909/reservas-excursiones-islandia",
+ "title": "Iceland Excursions",
+ "workflow": "CI",
+ "runs": 34,
+ "from": "2026-11-29T14:09:00Z",
+ "to": "2026-12-09T18:58:58Z",
+ "wait": {
+  "p50": 38.0,
+  "p90": 92.1,
+  "max": 112.0,
+  "samples": 34
+ },
+ "jobs": [
+  {
+   "name": "Guide app",
+   "p50": 77.0,
+   "p90": 94.5,
+   "max": 100.0,
+   "samples": 14,
+   "failures": 1,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "setup-node",
+     "p50": 3.0
+    },
+    {
+     "name": "npm ci",
+     "p50": 21.0
+    },
+    {
+     "name": "npm run format:check",
+     "p50": 1.0
+    },
+    {
+     "name": "npm run lint",
+     "p50": 2.0
+    },
+    {
+     "name": "npm run typecheck",
+     "p50": 1.5
+    },
+    {
+     "name": "npm run test",
+     "p50": 17.5
+    },
+    {
+     "name": "npm run build:web",
+     "p50": 24.5
+    },
+    {
+     "name": "Clean up",
+     "p50": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Web",
+   "p50": 29.0,
+   "p90": 34.8,
+   "max": 36.0,
+   "samples": 33,
+   "failures": 0,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "setup-node",
+     "p50": 2.0
+    },
+    {
+     "name": "npm ci",
+     "p50": 4.0
+    },
+    {
+     "name": "npm run format:check",
+     "p50": 1.0
+    },
+    {
+     "name": "npm run lint",
+     "p50": 2.0
+    },
+    {
+     "name": "npm run test",
+     "p50": 10.0
+    },
+    {
+     "name": "npm run build",
+     "p50": 3.0
+    },
+    {
+     "name": "Clean up",
+     "p50": 0.0
+    }
+   ]
+  },
+  {
+   "name": "API",
+   "p50": 17.0,
+   "p90": 22.0,
+   "max": 30.0,
+   "samples": 33,
+   "failures": 0,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "setup-node",
+     "p50": 3.0
+    },
+    {
+     "name": "npm ci",
+     "p50": 3.0
+    },
+    {
+     "name": "npm run format:check",
+     "p50": 1.0
+    },
+    {
+     "name": "npm run lint",
+     "p50": 1.0
+    },
+    {
+     "name": "npm run test",
+     "p50": 2.0
+    },
+    {
+     "name": "npm run build",
+     "p50": 1.0
+    },
+    {
+     "name": "Clean up",
+     "p50": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Detect changes",
+   "p50": 7.0,
+   "p90": 7.0,
+   "max": 7.0,
+   "samples": 3,
+   "failures": 0,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "paths-filter",
+     "p50": 0.0
+    },
+    {
+     "name": "Clean up",
+     "p50": 0.0
+    }
+   ]
+  }
+ ],
+ "opportunity": {
+  "job": "Guide app",
+  "step": "npm run build:web",
+  "p50": 24.5,
+  "share": 0.32
+ },
+ "weekly": [
+  {
+   "week": "2026-11-23",
+   "p50": 31.0,
+   "runs": 2
+  },
+  {
+   "week": "2026-11-30",
+   "p50": 38.0,
+   "runs": 29
+  },
+  {
+   "week": "2026-12-07",
+   "p50": 81.0,
+   "runs": 3
+  }
+ ],
+ "changes": [
+  {
+   "at": "2026-12-09T17:56:00Z",
+   "label": "PR #12: run only the checks that changed",
+   "url": "https://github.com/Don0909/reservas-excursiones-islandia/pull/12",
+   "before": {
+    "runs": 31,
+    "p50": 38.0
+   },
+   "after": {
+    "runs": 3,
+    "p50": 81.0
+   },
+   "enough": false,
+   "min_runs": 5
+  }
+ ],
+ "flaky": []
+}

@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource/jetbrains-mono/500.css";
+
+/*
+ * Pitstop theme. Every colour comes from Wada Sanzo's "A Dictionary of Color
+ * Combinations", combination 255 (digital values from the public transcription
+ * by mattdesl): Black #111314, Raw Sienna #bb7125, Calamine Blue #78cdd0 and
+ * Pyrite Yellow #cab356. Surfaces, lines and text are tints of those.
+ *
+ * Raw Sienna marks what is slow or failing; Calamine Blue what got better.
+ * Orange against blue stays apart for every common colour-vision deficiency,
+ * and every number also has its value written next to it.
+ * Text contrast (checked by script): ink 13.7:1, fg 11.3:1, muted 5.6:1 and
+ * slow-text 5.4:1 on the lightest surface; Raw Sienna itself is for marks only.
+ */
+:root {
+  color-scheme: dark;
+  --canvas: #111314; /* Black */
+  --surface: #1c1d18;
+  --surface-2: #25251b;
+  --line: #34342a;
+  --ink: #f5f1e1; /* tint of Pyrite Yellow */
+  --fg: #e7ddb3;
+  --muted: #ae9b4c; /* shade of Pyrite Yellow */
+  --accent: #cab356; /* Pyrite Yellow */
+  --slow: #bb7125; /* Raw Sienna, for marks */
+  --slow-text: #c98d51; /* tint of Raw Sienna, for text */
+  --good: #78cdd0; /* Calamine Blue */
+  --before: #4a4a3c;
+  --step-a: #3a3a2f;
+  --step-b: #45453a;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-slow: var(--slow);
+  --color-slow-text: var(--slow-text);
+  --color-good: var(--good);
+  --color-before: var(--before);
+  --color-step-a: var(--step-a);
+  --color-step-b: var(--step-b);
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--fg);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,5 @@
+node_modules
+dist
+package-lock.json
+# Written by the collector (python3 -m pitstop export)
+public/reports

@@ -16,7 +16,8 @@ It started from a real change: in [Iceland Excursions](https://github.com/Don090
 | Collector (Python, standard library only) | Done: incremental, stores every attempt, stops cleanly at the API rate limit |
 | Metrics and flaky-run detection | Done: p50, p90 and max per workflow, job and step; flaky runs by re-run or by commit |
 | "What if" replay | Done: path filters and faster steps, replayed over real push runs with a local clone |
-| Dashboard (React, TypeScript) on GitHub Pages | Planned |
+| Dashboard (React, TypeScript) | Done: overview, where the time goes, did it work, flaky runs, what if |
+| Publishing on GitHub Pages | Next |
 | Nightly collection in GitHub Actions | Planned |
 
 ## Collector
@@ -97,6 +98,25 @@ That is the change from PR #12, replayed over the 18 push runs before it. My han
 - **Missing commits are counted, not guessed.** A commit the clone does not have is reported and left out.
 - Examples in `scenarios/`: the path filters above, and caching the Playwright browser in Logn, which would cut waiting time by 11.5%.
 
+## Dashboard
+
+```
+cd collector
+python3 -m pitstop export --config ../pitstop.toml --db pitstop.sqlite --clones ../clones --out ../web/public/reports
+cd ../web
+npm install
+npm run dev
+```
+
+`pitstop.toml` says what the dashboard shows: each repository, the workflow to analyse, the CI changes to mark on its timeline, and the what-if scenarios to replay. `export` writes the JSON files the site reads; the site has no server.
+
+- **Overview.** One card per repository: typical and slow wait, flaky runs, the weekly trend, and the biggest opportunity, the largest step of the slowest job.
+- **Where the time goes.** Each job as a bar as long as its typical time, split into its steps in the order they run; a tick marks the p90. Steps shorter than 4% of the axis merge into one segment that says how many steps it holds, and the same numbers are in a table for screen readers.
+- **Did it work?** The typical wait week by week with every marked change, and before and after each one. Pitstop gives no verdict until there are 5 runs on each side of a change: with 3 runs after PR #12, two of which ran every check because they changed the workflow itself, any number would mislead. The after bar turns blue only for a real improvement.
+- **What if.** Each scenario's runner and waiting time before and after, with values written next to every bar, and a strip with one column per run: filled when a job would run, a dashed outline when it would be skipped.
+- **Palette.** Wada Sanzo's combination 255, from *A Dictionary of Color Combinations*: Black, Raw Sienna for what is slow, Calamine Blue for what got better, Pyrite Yellow for accents. Orange against blue stays apart for every common colour-vision deficiency; text contrast is 5.4:1 or more on every surface. The layout started as mockups in Google Stitch, in `docs/mockups/`.
+- **Tests.** Vitest and Testing Library on the real exported files, with axe accessibility checks on every page.
+
 ### Tests
 
 The tests run against real API answers recorded with:
@@ -113,5 +133,9 @@ The recorder slims every answer the same way the client does before writing it, 
 collector/pitstop/   API client, SQLite store, collector, metrics, flaky runs, report, what-if replay, command line, fixture recorder
 scenarios/           example what-if scenarios
 collector/tests/     unit tests and recorded API answers
+web/                 dashboard: React, TypeScript, Vite, Tailwind, TanStack Query, d3
+web/public/reports/ JSON written by `export`
+pitstop.toml         repositories, changes and scenarios the dashboard shows
+docs/mockups/        the Stitch mockups the dashboard started from
 .github/workflows/   CI for this repository
 ```

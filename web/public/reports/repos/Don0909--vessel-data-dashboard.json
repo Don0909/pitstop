@@ -1,0 +1,219 @@
+{
+ "name": "Don0909/vessel-data-dashboard",
+ "title": "Logn",
+ "workflow": "CI",
+ "runs": 19,
+ "from": "2026-12-02T05:48:36Z",
+ "to": "2026-12-05T15:49:20Z",
+ "wait": {
+  "p50": 135.0,
+  "p90": 170.6,
+  "max": 193.0,
+  "samples": 19
+ },
+ "jobs": [
+  {
+   "name": "End-to-end",
+   "p50": 133.5,
+   "p90": 168.5,
+   "max": 191.0,
+   "samples": 16,
+   "failures": 0,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "setup-node",
+     "p50": 4.0
+    },
+    {
+     "name": "setup-python",
+     "p50": 0.0
+    },
+    {
+     "name": "Generate the data",
+     "p50": 2.0
+    },
+    {
+     "name": "npm ci",
+     "p50": 4.0
+    },
+    {
+     "name": "npx playwright install --with-deps chromium",
+     "p50": 20.0
+    },
+    {
+     "name": "npm run e2e",
+     "p50": 96.0
+    },
+    {
+     "name": "upload-artifact",
+     "p50": 0.0
+    },
+    {
+     "name": "Clean up",
+     "p50": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Mobile",
+   "p50": 71.0,
+   "p90": 86.8,
+   "max": 90.0,
+   "samples": 13,
+   "failures": 0,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "setup-node",
+     "p50": 3.0
+    },
+    {
+     "name": "npm ci",
+     "p50": 18.0
+    },
+    {
+     "name": "npm run format:check",
+     "p50": 1.0
+    },
+    {
+     "name": "npm run lint",
+     "p50": 2.0
+    },
+    {
+     "name": "npm run typecheck",
+     "p50": 1.0
+    },
+    {
+     "name": "npm run test",
+     "p50": 20.0
+    },
+    {
+     "name": "npm run build:web",
+     "p50": 21.0
+    },
+    {
+     "name": "Clean up",
+     "p50": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Web",
+   "p50": 28.0,
+   "p90": 36.0,
+   "max": 40.0,
+   "samples": 19,
+   "failures": 0,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "setup-node",
+     "p50": 3.0
+    },
+    {
+     "name": "npm ci",
+     "p50": 4.0
+    },
+    {
+     "name": "npm run format:check",
+     "p50": 1.0
+    },
+    {
+     "name": "npm run lint",
+     "p50": 3.0
+    },
+    {
+     "name": "npm run test",
+     "p50": 6.0
+    },
+    {
+     "name": "npm run build",
+     "p50": 4.0
+    },
+    {
+     "name": "npm run size",
+     "p50": 0.0
+    },
+    {
+     "name": "Clean up",
+     "p50": 1.0
+    }
+   ]
+  },
+  {
+   "name": "Generator",
+   "p50": 26.0,
+   "p90": 30.4,
+   "max": 34.0,
+   "samples": 19,
+   "failures": 0,
+   "steps": [
+    {
+     "name": "Set up",
+     "p50": 1.0
+    },
+    {
+     "name": "checkout",
+     "p50": 1.0
+    },
+    {
+     "name": "setup-python",
+     "p50": 0.0
+    },
+    {
+     "name": "python -m unittest -v",
+     "p50": 19.0
+    },
+    {
+     "name": "Committed data matches the generator",
+     "p50": 0.0
+    },
+    {
+     "name": "Generated data matches the committed hashes",
+     "p50": 2.0
+    },
+    {
+     "name": "Clean up",
+     "p50": 0.0
+    }
+   ]
+  }
+ ],
+ "opportunity": {
+  "job": "End-to-end",
+  "step": "npm run e2e",
+  "p50": 96.0,
+  "share": 0.72
+ },
+ "weekly": [
+  {
+   "week": "2026-11-30",
+   "p50": 135.0,
+   "runs": 19
+  }
+ ],
+ "changes": [],
+ "flaky": []
+}
