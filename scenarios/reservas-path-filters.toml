@@ -1,0 +1,21 @@
+# The change shipped in Iceland Excursions PR #12, replayed over the runs before it:
+# each job runs only when the files it checks change. Every run now waits for a
+# change detector first, which took 7 s in that PR.
+name = "Iceland Excursions: run only the checks for the parts that changed"
+extra_job_seconds = 7
+before = "2026-12-09T17:56:00Z"  # PR #12 itself; later runs already have the filters
+
+[[only_if_changed]]
+workflow = "CI"
+job = "API"
+paths = ["api/**", ".github/workflows/ci.yml", ".nvmrc"]
+
+[[only_if_changed]]
+workflow = "CI"
+job = "Web"
+paths = ["web/**", ".github/workflows/ci.yml", ".nvmrc"]
+
+[[only_if_changed]]
+workflow = "CI"
+job = "Guide app"
+paths = ["mobile/**", "web/src/**", ".github/workflows/ci.yml", ".nvmrc"]

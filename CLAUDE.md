@@ -4,8 +4,8 @@ Proyecto de portfolio para la candidatura a Asana (Software Engineer, Developmen
 
 ## Estructura
 
-- collector/: Python 3.12, solo biblioteca estándar (tests con unittest). Cliente de la API de GitHub Actions, base SQLite con migraciones (PRAGMA user_version), recolector incremental, métricas (p50/p90 por workflow, trabajo y paso), fallos intermitentes, informe en texto y JSON, grabador de fixtures
-- Próximas fases: simulador "what if", panel en React + TypeScript + Tailwind en GitHub Pages, recolección nocturna en GitHub Actions
+- collector/: Python 3.12, solo biblioteca estándar (tests con unittest). Cliente de la API de GitHub Actions, base SQLite con migraciones (PRAGMA user_version), recolector incremental, métricas (p50/p90 por workflow, trabajo y paso), fallos intermitentes, informe en texto y JSON, simulador what-if (reglas en TOML, archivos cambiados con git), grabador de fixtures
+- Próximas fases: panel en React + TypeScript + Tailwind en GitHub Pages, recolección nocturna en GitHub Actions
 
 ## Comandos
 
@@ -13,6 +13,7 @@ Proyecto de portfolio para la candidatura a Asana (Software Engineer, Developmen
 - `python3 -m pitstop collect --repo OWNER/NAME --db pitstop.sqlite` (sin token: 60 peticiones por hora; GITHUB_TOKEN las sube)
 - `python3 -m pitstop record --repo OWNER/NAME --runs 6 --out tests/fixtures/NOMBRE.json` (graba respuestas reales recortadas para los tests)
 - `python3 -m pitstop report --repo OWNER/NAME --db pitstop.sqlite [--json report.json]`
+- `python3 -m pitstop whatif --repo OWNER/NAME --db pitstop.sqlite --git CLON --scenario ../scenarios/X.toml` (solo ejecuciones push)
 
 ## Reglas
 

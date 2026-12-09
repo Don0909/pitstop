@@ -20,6 +20,7 @@ class CollectResult:
     saved: int = 0
     already_stored: int = 0
     still_running: int = 0
+    filtered_out: int = 0
     requests: int = 0
     rate_limited_until: int | None = None
 
@@ -34,11 +35,16 @@ def collect(
     repo: str,
     max_pages: int = 10,
     per_page: int = 100,
+    workflows: set[str] | None = None,
 ) -> CollectResult:
+    """`workflows` keeps only runs whose workflow name or file path is in it."""
     result = CollectResult()
     requests_before = client.requests_made
     try:
         for run in client.workflow_runs(repo, per_page=per_page, max_pages=max_pages):
+            if workflows and run["name"] not in workflows and run["path"] not in workflows:
+                result.filtered_out += 1
+                continue
             if run["status"] != "completed":
                 result.still_running += 1
                 continue

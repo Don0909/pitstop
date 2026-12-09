@@ -129,3 +129,13 @@ class ScrubTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WorkflowFilterTest(unittest.TestCase):
+    def test_other_workflows_cost_no_requests(self):
+        transport = ReplayTransport.from_file(FIXTURE)
+        db = fresh_db()
+        result = collect(GitHubClient(transport=transport), db, REPO, max_pages=1, per_page=6, workflows={"CI"})
+        self.assertEqual((result.saved, result.filtered_out), (2, 4))
+        self.assertEqual(len(transport.calls), 3)
+        self.assertEqual({w for (w,) in db.execute("SELECT DISTINCT workflow FROM runs")}, {"CI"})

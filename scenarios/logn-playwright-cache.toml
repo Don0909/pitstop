@@ -1,0 +1,9 @@
+# Logn downloads the same Chromium for its end-to-end tests on every run.
+# With the browser cached, restoring it is assumed to take a quarter of the time.
+name = "Logn: cache the Playwright browser"
+
+[[speed_up_step]]
+workflow = "CI"
+job = "End-to-end"
+step = "Run npx playwright install --with-deps chromium"
+keep = 0.25
