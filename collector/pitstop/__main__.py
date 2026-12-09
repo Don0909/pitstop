@@ -4,6 +4,7 @@ python3 -m pitstop collect --repo OWNER/NAME [--repo ...] --db pitstop.sqlite
 python3 -m pitstop record --repo OWNER/NAME --runs 10 --out tests/fixtures/NAME.json
 python3 -m pitstop report --repo OWNER/NAME --db pitstop.sqlite [--json report.json]
 python3 -m pitstop whatif --repo OWNER/NAME --db pitstop.sqlite --git ../clone --scenario rules.toml
+python3 -m pitstop export --config ../pitstop.toml --db pitstop.sqlite --clones ../clones --out ../web/public/reports
 
 A token in GITHUB_TOKEN raises the limit from 60 to thousands of requests an
 hour; in GitHub Actions the workflow's own token is enough.
@@ -22,6 +23,7 @@ from .collect import collect
 from .fixtures import RecordingTransport
 from .github import GitHubClient
 from .report import build_report, format_text
+from . import export as exporter
 from . import whatif
 
 
@@ -90,6 +92,16 @@ def run_whatif(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_export(args: argparse.Namespace) -> int:
+    if not args.db.exists():
+        print(f"No database at {args.db}; run `collect` first.", file=sys.stderr)
+        return 1
+    config = exporter.load_config(args.config)
+    counts = exporter.export(store.connect(args.db), config, args.config.parent, args.clones, args.out)
+    print(f"Wrote {counts['repos']} repositories and {counts['scenarios']} scenarios to {args.out}")
+    return 0
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="pitstop", description="Where your CI time goes.")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -121,6 +133,13 @@ def main() -> None:
     whatif_cmd.add_argument("--scenario", type=Path, required=True, help="TOML file with the rules")
     whatif_cmd.add_argument("--json", type=Path, metavar="FILE", help="write the replay as JSON instead")
     whatif_cmd.set_defaults(handler=run_whatif)
+
+    export_cmd = commands.add_parser("export", help="write the JSON files the dashboard reads")
+    export_cmd.add_argument("--config", type=Path, default=Path("../pitstop.toml"))
+    export_cmd.add_argument("--db", type=Path, default=Path("pitstop.sqlite"))
+    export_cmd.add_argument("--clones", type=Path, help="folder with a clone of each repository, for what-if")
+    export_cmd.add_argument("--out", type=Path, default=Path("../web/public/reports"))
+    export_cmd.set_defaults(handler=run_export)
 
     args = parser.parse_args()
     sys.exit(args.handler(args))

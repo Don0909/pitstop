@@ -1,0 +1,24 @@
+# What the dashboard shows: for each repository, the workflow to analyse, the
+# CI changes worth marking on its timeline, and the what-if scenarios to replay.
+
+[[repo]]
+name = "Don0909/reservas-excursiones-islandia"
+title = "Iceland Excursions"
+workflow = "CI"
+scenarios = ["scenarios/reservas-path-filters.toml"]
+
+[[repo.change]]
+at = "2026-12-09T17:56:00Z"
+label = "PR #12: run only the checks that changed"
+url = "https://github.com/Don0909/reservas-excursiones-islandia/pull/12"
+
+[[repo]]
+name = "Don0909/vessel-data-dashboard"
+title = "Logn"
+workflow = "CI"
+scenarios = ["scenarios/logn-playwright-cache.toml"]
+
+[[repo]]
+name = "Don0909/pitstop"
+title = "Pitstop"
+workflow = "CI"
