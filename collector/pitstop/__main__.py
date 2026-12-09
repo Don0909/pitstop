@@ -2,6 +2,7 @@
 
 python3 -m pitstop collect --repo OWNER/NAME [--repo ...] --db pitstop.sqlite
 python3 -m pitstop record --repo OWNER/NAME --runs 10 --out tests/fixtures/NAME.json
+python3 -m pitstop report --repo OWNER/NAME --db pitstop.sqlite [--json report.json]
 
 A token in GITHUB_TOKEN raises the limit from 60 to thousands of requests an
 hour; in GitHub Actions the workflow's own token is enough.
@@ -10,6 +11,7 @@ hour; in GitHub Actions the workflow's own token is enough.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 from pathlib import Path
@@ -18,6 +20,7 @@ from . import store
 from .collect import collect
 from .fixtures import RecordingTransport
 from .github import GitHubClient
+from .report import build_report, format_text
 
 
 def run_collect(args: argparse.Namespace) -> int:
@@ -53,6 +56,20 @@ def run_record(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_report(args: argparse.Namespace) -> int:
+    if not args.db.exists():
+        print(f"No database at {args.db}; run `collect` first.", file=sys.stderr)
+        return 1
+    connection = store.connect(args.db)
+    reports = [build_report(connection, repo, top_steps=args.top) for repo in args.repo]
+    if args.json:
+        args.json.write_text(json.dumps(reports, indent=1) + "\n", encoding="utf-8")
+        print(f"Wrote {len(reports)} report(s) to {args.json}")
+    else:
+        print("\n".join(format_text(report) for report in reports))
+    return 0
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="pitstop", description="Where your CI time goes.")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -68,6 +85,13 @@ def main() -> None:
     record_cmd.add_argument("--runs", type=int, default=10)
     record_cmd.add_argument("--out", type=Path, required=True)
     record_cmd.set_defaults(handler=run_record)
+
+    report_cmd = commands.add_parser("report", help="typical and slow times, slowest steps, flaky runs")
+    report_cmd.add_argument("--repo", action="append", required=True, help="OWNER/NAME; repeat for more")
+    report_cmd.add_argument("--db", type=Path, default=Path("pitstop.sqlite"))
+    report_cmd.add_argument("--top", type=int, default=10, help="how many slow steps to list (default: 10)")
+    report_cmd.add_argument("--json", type=Path, metavar="FILE", help="write the reports as JSON instead")
+    report_cmd.set_defaults(handler=run_report)
 
     args = parser.parse_args()
     sys.exit(args.handler(args))
