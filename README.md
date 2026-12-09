@@ -1,5 +1,9 @@
 # Pitstop
 
+![CI](https://github.com/Don0909/pitstop/actions/workflows/ci.yml/badge.svg)
+
+**Live dashboard:** [don0909.github.io/pitstop](https://don0909.github.io/pitstop/) · **Case study:** [docs/case-study.md](docs/case-study.md)
+
 **Where your CI time goes.** Pitstop reads the history of GitHub Actions, stores every run, job and step, and answers four questions about a repository's CI:
 
 1. **Where does the time go?** Typical and worst-case time of every job and step, and how it changes.
@@ -17,8 +21,7 @@ It started from a real change: in [Iceland Excursions](https://github.com/Don090
 | Metrics and flaky-run detection | Done: p50, p90 and max per workflow, job and step; flaky runs by re-run or by commit |
 | "What if" replay | Done: path filters and faster steps, replayed over real push runs with a local clone |
 | Dashboard (React, TypeScript) | Done: overview, where the time goes, did it work, flaky runs, what if |
-| Publishing on GitHub Pages | Next |
-| Nightly collection in GitHub Actions | Planned |
+| Nightly collection and GitHub Pages | Done: every night a workflow collects, exports and publishes the site |
 
 ## Collector
 
@@ -116,6 +119,10 @@ npm run dev
 - **What if.** Each scenario's runner and waiting time before and after, with values written next to every bar, and a strip with one column per run: filled when a job would run, a dashed outline when it would be skipped.
 - **Palette.** Wada Sanzo's combination 255, from *A Dictionary of Color Combinations*: Black, Raw Sienna for what is slow, Calamine Blue for what got better, Pyrite Yellow for accents. Orange against blue stays apart for every common colour-vision deficiency; text contrast is 5.4:1 or more on every surface. The layout started as mockups in Google Stitch, in `docs/mockups/`.
 - **Tests.** Vitest and Testing Library on the real exported files, with axe accessibility checks on every page.
+
+## Nightly collection
+
+`.github/workflows/publish.yml` runs every night at 03:17 UTC, on every push to `main`, and by hand. It collects the new runs with the workflow's own token, clones the repositories (trees only, no file contents) for the what-if replays, exports the JSON, builds the site and publishes it on GitHub Pages. The SQLite database is not in git: it lives in the Actions cache between runs, and if the cache is gone the collector rebuilds it from the API in one run. The JSON files in `web/public/reports` are a snapshot for local development and the tests.
 
 ### Tests
 

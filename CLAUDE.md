@@ -7,7 +7,8 @@ Proyecto de portfolio para la candidatura a Asana (Software Engineer, Developmen
 - collector/: Python 3.12, solo biblioteca estándar (tests con unittest). Cliente de la API de GitHub Actions, base SQLite con migraciones (PRAGMA user_version), recolector incremental, métricas (p50/p90 por workflow, trabajo y paso), fallos intermitentes, informe en texto y JSON, simulador what-if (reglas en TOML, archivos cambiados con git), grabador de fixtures
 - web/: panel en React + TypeScript + Vite + Tailwind v4 + TanStack Query + React Router + d3; lee los JSON de web/public/reports (los escribe `export`)
 - pitstop.toml: repos, workflow, cambios marcados y escenarios que muestra el panel
-- Próxima fase: recolección nocturna en GitHub Actions y publicación en GitHub Pages
+- .github/workflows/publish.yml: cada noche (y en cada push a main) recoge, exporta y publica en GitHub Pages; la base SQLite vive en la caché de Actions
+- docs/case-study.md: caso de estudio (inglés)
 
 ## Comandos
 

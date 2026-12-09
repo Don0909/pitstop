@@ -1,0 +1,95 @@
+name: Collect and publish
+
+# Every night Pitstop collects the new GitHub Actions runs of the repositories in
+# pitstop.toml, exports the dashboard files and publishes the site on GitHub Pages.
+# A push to main publishes too, so code changes go live without waiting.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Collect and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      # The database is not in git: it lives in the Actions cache between runs.
+      # If the cache is gone, the collector rebuilds it from the API in one run.
+      - name: Restore the database
+        uses: actions/cache@v4
+        with:
+          path: collector/pitstop.sqlite
+          key: pitstop-db-${{ github.run_id }}
+          restore-keys: pitstop-db-
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Collect new runs
+        working-directory: collector
+        env:
+          # The workflow's own token: about 1,000 API requests an hour, enough for every run.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m pitstop collect --db pitstop.sqlite --workflow CI \
+            --repo Don0909/reservas-excursiones-islandia \
+            --repo Don0909/vessel-data-dashboard \
+            --repo Don0909/pitstop
+
+      # What-if replays read the changed files of each commit from git. Trees are
+      # enough for that, so the clones skip file contents.
+      - name: Clone the repositories for what-if
+        run: |
+          mkdir -p clones
+          for repo in reservas-excursiones-islandia vessel-data-dashboard; do
+            git clone --quiet --bare --filter=blob:none "https://github.com/Don0909/$repo.git" "clones/$repo.git"
+          done
+
+      - name: Export the dashboard files
+        working-directory: collector
+        run: python -m pitstop export --config ../pitstop.toml --db pitstop.sqlite --clones ../clones --out ../web/public/reports
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build the site
+        working-directory: web
+        run: |
+          npm ci
+          npm run build:pages
+          # GitHub Pages answers unknown paths with 404.html: the app handles its own routes.
+          cp dist/index.html dist/404.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    name: Publish on GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
